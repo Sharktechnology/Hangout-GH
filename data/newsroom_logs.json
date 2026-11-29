@@ -1,0 +1,746 @@
+[
+  {
+    "id": "log-1794777834105-1xb2m",
+    "timestamp": "2026-11-15T21:23:54.105Z",
+    "level": "info",
+    "category": "system",
+    "message": "Deleted jewelry type (reassigned 1 product(s))."
+  },
+  {
+    "id": "log-1794777834097-6h68d",
+    "timestamp": "2026-11-15T21:23:54.097Z",
+    "level": "info",
+    "category": "system",
+    "message": "Deleted jewelry subcategory (reassigned 1 product(s))."
+  },
+  {
+    "id": "log-1794777834080-nji58",
+    "timestamp": "2026-11-15T21:23:54.080Z",
+    "level": "info",
+    "category": "system",
+    "message": "Updated jewelry subcategory \"African Royal Collection\"."
+  },
+  {
+    "id": "log-1794777834029-6ijai",
+    "timestamp": "2026-11-15T21:23:54.029Z",
+    "level": "info",
+    "category": "system",
+    "message": "Updated jewelry type \"Traditional Waist Bead\"."
+  },
+  {
+    "id": "log-1794777834023-k8h9r",
+    "timestamp": "2026-11-15T21:23:54.023Z",
+    "level": "info",
+    "category": "system",
+    "message": "Created jewelry type \"Waist Bead\"."
+  },
+  {
+    "id": "log-1794777834015-vu0ng",
+    "timestamp": "2026-11-15T21:23:54.015Z",
+    "level": "info",
+    "category": "system",
+    "message": "Updated jewelry subcategory \"African Royal Collection\"."
+  },
+  {
+    "id": "log-1794777834008-f720i",
+    "timestamp": "2026-11-15T21:23:54.008Z",
+    "level": "info",
+    "category": "system",
+    "message": "Created jewelry subcategory \"Traditional Ghanaian Jewelry\"."
+  },
+  {
+    "id": "log-1794777169950-ztp2z",
+    "timestamp": "2026-11-15T21:12:49.950Z",
+    "level": "info",
+    "category": "publishing",
+    "message": "Google Search Console sitemap ping submitted (404)."
+  },
+  {
+    "id": "log-1794777169858-32e44",
+    "timestamp": "2026-11-15T21:12:49.858Z",
+    "level": "info",
+    "category": "publishing",
+    "message": "Deleted queue entry \"Accra Tech Summit Launches Cross-Border Innovation Fund (Verified)\"."
+  },
+  {
+    "id": "log-1794777169736-3s5u9",
+    "timestamp": "2026-11-15T21:12:49.736Z",
+    "level": "success",
+    "category": "publishing",
+    "message": "Social media dispatch synchronized for: \"Accra Tech Summit Launches Cross-Border Innovation Fund (Verified)\"",
+    "details": {
+      "destinations": [
+        "Hangout GH Social Desk"
+      ],
+      "socialCaptions": {
+        "twitter": "Accra Tech Summit Launches Cross-Border Innovation Fund | Hangout GH",
+        "facebook": "Accra Tech Summit Launches Cross-Border Innovation Fund — Read on Hangout GH",
+        "instagram": "Accra Tech Summit Launches Cross-Border Innovation Fund — Hangout GH",
+        "telegram": "Accra Tech Summit Launches Cross-Border Innovation Fund"
+      }
+    }
+  },
+  {
+    "id": "log-1794777169736-stuj9",
+    "timestamp": "2026-11-15T21:12:49.736Z",
+    "level": "success",
+    "category": "publishing",
+    "message": "Approved and published: \"Accra Tech Summit Launches Cross-Border Innovation Fund (Verified)\" by Test Admin."
+  },
+  {
+    "id": "log-1794777169721-ndd3e",
+    "timestamp": "2026-11-15T21:12:49.721Z",
+    "level": "info",
+    "category": "rewriting",
+    "message": "Updated draft in queue for \"Accra Tech Summit Launches Cross-Border Innovation Fund (Verified)\"."
+  },
+  {
+    "id": "log-1794777169709-tfgdp",
+    "timestamp": "2026-11-15T21:12:49.709Z",
+    "level": "info",
+    "category": "publishing",
+    "message": "Manual submission \"Accra Tech Summit Launches Cross-Border Innovation Fund\" saved with status \"pending_review\"."
+  },
+  {
+    "id": "log-1794777169322-prlqa",
+    "timestamp": "2026-11-15T21:12:49.322Z",
+    "level": "info",
+    "category": "system",
+    "message": "Uploaded 3 media asset(s) to WordPress Media Library."
+  },
+  {
+    "id": "log-1793633943237-8rzg4",
+    "timestamp": "2026-11-02T15:39:03.237Z",
+    "level": "info",
+    "category": "publishing",
+    "message": "Google Search Console sitemap ping submitted (404)."
+  },
+  {
+    "id": "log-1793633943217-79oz5",
+    "timestamp": "2026-11-02T15:39:03.217Z",
+    "level": "info",
+    "category": "publishing",
+    "message": "Google Search Console sitemap ping submitted (404)."
+  },
+  {
+    "id": "log-1793633943162-8u67v",
+    "timestamp": "2026-11-02T15:39:03.162Z",
+    "level": "success",
+    "category": "publishing",
+    "message": "Social media dispatch synchronized for: \"Hangout GH Editorial Automation Verification Dispatch\"",
+    "details": {
+      "destinations": [
+        "Hangout GH Social Desk"
+      ],
+      "socialCaptions": {
+        "twitter": "Hangout GH Editorial Automation System Live 🇬🇭⚡ #HangoutGH #AfricanJournalism",
+        "facebook": "Hangout GH Editorial System Verified. Delivering original Ghanaian journalism.",
+        "instagram": "Behind the scenes at the Hangout GH Automated Newsroom. 🇬🇭📲 Link in bio.",
+        "telegram": "📡 Hangout GH Editorial System operational. https://hangoutgh.com"
+      }
+    }
+  },
+  {
+    "id": "log-1793633943140-810e4",
+    "timestamp": "2026-11-02T15:39:03.140Z",
+    "level": "success",
+    "category": "publishing",
+    "message": "Social media dispatch synchronized for: \"Hangout GH Brief: We uncovered GH¢22m VAT liability for 2021–2024, working to settle it – GPCL MD\"",
+    "details": {
+      "destinations": [
+        "Hangout GH Social Desk"
+      ],
+      "socialCaptions": {
+        "twitter": "Hangout GH Brief: We uncovered GH¢22m VAT liability for 2021–2024, working to settle it – GPCL MD - Full story on Hangout GH 🇬🇭",
+        "facebook": "Hangout GH Brief: We uncovered GH¢22m VAT liability for 2021–2024, working to settle it – GPCL MD. Read the full analysis on Hangout GH.",
+        "instagram": "Hangout GH Brief: We uncovered GH¢22m VAT liability for 2021–2024, working to settle it – GPCL MD 📲 Link in bio.",
+        "telegram": "Hangout GH Brief: We uncovered GH¢22m VAT liability for 2021–2024, working to settle it – GPCL MD - Live on Hangout GH"
+      }
+    }
+  },
+  {
+    "id": "log-1793633943140-yewbz",
+    "timestamp": "2026-11-02T15:39:03.140Z",
+    "level": "success",
+    "category": "publishing",
+    "message": "Manually approved and published: \"Hangout GH Brief: We uncovered GH¢22m VAT liability for 2021–2024, working to settle it – GPCL MD\" by Managing Editor."
+  },
+  {
+    "id": "log-1793633943099-mbx55",
+    "timestamp": "2026-11-02T15:39:03.099Z",
+    "level": "warn",
+    "category": "discovery",
+    "message": "Error fetching feed Techpoint Africa: Status code 403"
+  },
+  {
+    "id": "log-1793633942962-zh55b",
+    "timestamp": "2026-11-02T15:39:02.962Z",
+    "level": "info",
+    "category": "discovery",
+    "message": "Fetched 28 raw stories from \"GFA Official Press Dispatches\"."
+  },
+  {
+    "id": "log-1793633942604-bz2j0",
+    "timestamp": "2026-11-02T15:39:02.604Z",
+    "level": "info",
+    "category": "discovery",
+    "message": "Fetched 50 raw stories from \"MyJoyOnline Business\"."
+  },
+  {
+    "id": "log-1793633941780-yro7a",
+    "timestamp": "2026-11-02T15:39:01.780Z",
+    "level": "info",
+    "category": "discovery",
+    "message": "Fetched 31 raw stories from \"BBC News Africa\"."
+  },
+  {
+    "id": "log-1793633941739-5moiq",
+    "timestamp": "2026-11-02T15:39:01.739Z",
+    "level": "info",
+    "category": "quality",
+    "message": "Queued article \"Hangout GH Brief: We uncovered GH¢22m VAT liability for 2021–2024, working to settle it – GPCL MD\" for review (Score: 84%)."
+  },
+  {
+    "id": "log-1793633941737-ruo9g",
+    "timestamp": "2026-11-02T15:39:01.737Z",
+    "level": "warn",
+    "category": "rewriting",
+    "message": "Gemini API fallback invoked: {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+  },
+  {
+    "id": "log-1793633937680-et397",
+    "timestamp": "2026-11-02T15:38:57.680Z",
+    "level": "info",
+    "category": "rewriting",
+    "message": "Rewriting story \"We uncovered GH¢22m VAT liability for 2021–2024, working to settle it – GPCL MD\" from Starr FM Ghana (Entertainment & Culture) via Gemini."
+  },
+  {
+    "id": "log-1793633937679-1swix",
+    "timestamp": "2026-11-02T15:38:57.679Z",
+    "level": "error",
+    "category": "rewriting",
+    "message": "Failed to rewrite \"Techiman SHS assault video: Parliamentary Committee calls for reintroduction of safe disciplinary standards\": Source material is too sparse to produce an authoritative, verified article."
+  },
+  {
+    "id": "log-1793633937678-jmes9",
+    "timestamp": "2026-11-02T15:38:57.678Z",
+    "level": "info",
+    "category": "rewriting",
+    "message": "Rewriting story \"Techiman SHS assault video: Parliamentary Committee calls for reintroduction of safe disciplinary standards\" from Starr FM Ghana (Entertainment & Culture) via Gemini."
+  },
+  {
+    "id": "log-1793633937677-a1fci",
+    "timestamp": "2026-11-02T15:38:57.677Z",
+    "level": "error",
+    "category": "rewriting",
+    "message": "Failed to rewrite \"Illegal mining threatens Ghana, Côte d’Ivoire relationship over water pollution – Zanetor Rawlings\": Source material is too sparse to produce an authoritative, verified article."
+  },
+  {
+    "id": "log-1793633937675-onloa",
+    "timestamp": "2026-11-02T15:38:57.675Z",
+    "level": "info",
+    "category": "rewriting",
+    "message": "Rewriting story \"Illegal mining threatens Ghana, Côte d’Ivoire relationship over water pollution – Zanetor Rawlings\" from Starr FM Ghana (Entertainment & Culture) via Gemini."
+  },
+  {
+    "id": "log-1793633937674-3zjz8",
+    "timestamp": "2026-11-02T15:38:57.674Z",
+    "level": "info",
+    "category": "discovery",
+    "message": "Fetched 10 raw stories from \"Starr FM Ghana (Entertainment & Culture)\"."
+  },
+  {
+    "id": "log-1793633936946-57oi6",
+    "timestamp": "2026-11-02T15:38:56.946Z",
+    "level": "info",
+    "category": "quality",
+    "message": "Queued article \"Hangout GH Brief: Alcaraz Wins Vienna Open To Maintain Perfect Record\" for review (Score: 79%)."
+  },
+  {
+    "id": "log-1793633936945-6jz5w",
+    "timestamp": "2026-11-02T15:38:56.945Z",
+    "level": "warn",
+    "category": "rewriting",
+    "message": "Gemini API fallback invoked: Gemini API call timed out after 10s"
+  },
+  {
+    "id": "log-1793633926944-2zrlc",
+    "timestamp": "2026-11-02T15:38:46.944Z",
+    "level": "info",
+    "category": "rewriting",
+    "message": "Rewriting story \"Alcaraz Wins Vienna Open To Maintain Perfect Record\" from Daily Guide Network (Ghana) via Gemini."
+  },
+  {
+    "id": "log-1793633926941-vg4s7",
+    "timestamp": "2026-11-02T15:38:46.941Z",
+    "level": "info",
+    "category": "quality",
+    "message": "Queued article \"Hangout GH Brief: Two Arrested In Techiman Over Fabulous Ladies Agartha Takyiwaa’s Murder\" for review (Score: 79%)."
+  },
+  {
+    "id": "log-1793633926939-9sdzy",
+    "timestamp": "2026-11-02T15:38:46.939Z",
+    "level": "warn",
+    "category": "rewriting",
+    "message": "Gemini API fallback invoked: {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+  },
+  {
+    "id": "log-1793633922777-5d0lg",
+    "timestamp": "2026-11-02T15:38:42.777Z",
+    "level": "info",
+    "category": "rewriting",
+    "message": "Rewriting story \"Two Arrested In Techiman Over Fabulous Ladies Agartha Takyiwaa’s Murder\" from Daily Guide Network (Ghana) via Gemini."
+  },
+  {
+    "id": "log-1793633922775-xsk4j",
+    "timestamp": "2026-11-02T15:38:42.775Z",
+    "level": "info",
+    "category": "quality",
+    "message": "Queued article \"Hangout GH Brief: FIFA To Build Two New Astro Turf Pitches At Ghanaman Soccer Centre\" for review (Score: 79%)."
+  },
+  {
+    "id": "log-1793633922772-h1h5f",
+    "timestamp": "2026-11-02T15:38:42.772Z",
+    "level": "warn",
+    "category": "rewriting",
+    "message": "Gemini API fallback invoked: Gemini API call timed out after 10s"
+  },
+  {
+    "id": "log-1793633912768-vzepe",
+    "timestamp": "2026-11-02T15:38:32.768Z",
+    "level": "info",
+    "category": "rewriting",
+    "message": "Rewriting story \"FIFA To Build Two New Astro Turf Pitches At Ghanaman Soccer Centre\" from Daily Guide Network (Ghana) via Gemini."
+  },
+  {
+    "id": "log-1793633912766-9u6wv",
+    "timestamp": "2026-11-02T15:38:32.766Z",
+    "level": "info",
+    "category": "discovery",
+    "message": "Fetched 13 raw stories from \"Daily Guide Network (Ghana)\"."
+  },
+  {
+    "id": "log-1793633912669-mq6w9",
+    "timestamp": "2026-11-02T15:38:32.669Z",
+    "level": "info",
+    "category": "discovery",
+    "message": "Starting news discovery across 6 enabled sources."
+  },
+  {
+    "id": "log-1793633912667-cbavy",
+    "timestamp": "2026-11-02T15:38:32.667Z",
+    "level": "info",
+    "category": "discovery",
+    "message": "Manual news discovery trigger received from admin."
+  },
+  {
+    "id": "log-1793633799509-lflzo",
+    "timestamp": "2026-11-02T15:36:39.509Z",
+    "level": "info",
+    "category": "rewriting",
+    "message": "Rewriting story \"FIFA To Build Two New Astro Turf Pitches At Ghanaman Soccer Centre\" from Daily Guide Network (Ghana) via Gemini."
+  },
+  {
+    "id": "log-1793633799507-74phx",
+    "timestamp": "2026-11-02T15:36:39.507Z",
+    "level": "info",
+    "category": "discovery",
+    "message": "Fetched 13 raw stories from \"Daily Guide Network (Ghana)\"."
+  },
+  {
+    "id": "log-1793633799291-3bnvz",
+    "timestamp": "2026-11-02T15:36:39.291Z",
+    "level": "info",
+    "category": "discovery",
+    "message": "Starting news discovery across 6 enabled sources."
+  },
+  {
+    "id": "log-1793633799289-cke61",
+    "timestamp": "2026-11-02T15:36:39.289Z",
+    "level": "info",
+    "category": "discovery",
+    "message": "Manual news discovery trigger received from admin."
+  },
+  {
+    "id": "log-1793633785182-6e98x",
+    "timestamp": "2026-11-02T15:36:25.182Z",
+    "level": "info",
+    "category": "publishing",
+    "message": "Google Search Console sitemap ping submitted (404)."
+  },
+  {
+    "id": "log-1793633785094-qs8nt",
+    "timestamp": "2026-11-02T15:36:25.094Z",
+    "level": "success",
+    "category": "publishing",
+    "message": "Social media dispatch synchronized for: \"Hangout GH Editorial Automation Verification Dispatch\"",
+    "details": {
+      "destinations": [
+        "Hangout GH Social Desk"
+      ],
+      "socialCaptions": {
+        "twitter": "Hangout GH Editorial Automation System Live 🇬🇭⚡ #HangoutGH #AfricanJournalism",
+        "facebook": "Hangout GH Editorial System Verified. Delivering original Ghanaian journalism.",
+        "instagram": "Behind the scenes at the Hangout GH Automated Newsroom. 🇬🇭📲 Link in bio.",
+        "telegram": "📡 Hangout GH Editorial System operational. https://hangoutgh.com"
+      }
+    }
+  },
+  {
+    "id": "log-1793633742108-wgvo9",
+    "timestamp": "2026-11-02T15:35:42.108Z",
+    "level": "info",
+    "category": "rewriting",
+    "message": "Rewriting story \"Alcaraz Wins Vienna Open To Maintain Perfect Record\" from Daily Guide Network (Ghana) via Gemini."
+  },
+  {
+    "id": "log-1793633742108-hjqj1",
+    "timestamp": "2026-11-02T15:35:42.108Z",
+    "level": "info",
+    "category": "quality",
+    "message": "Queued article \"Hangout GH Brief: Two Arrested In Techiman Over Fabulous Ladies Agartha Takyiwaa’s Murder\" for review (Score: 79%)."
+  },
+  {
+    "id": "log-1793633742106-0zj1p",
+    "timestamp": "2026-11-02T15:35:42.106Z",
+    "level": "warn",
+    "category": "rewriting",
+    "message": "Gemini API fallback invoked: {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+  },
+  {
+    "id": "log-1793633738299-8lr6t",
+    "timestamp": "2026-11-02T15:35:38.299Z",
+    "level": "info",
+    "category": "rewriting",
+    "message": "Rewriting story \"Two Arrested In Techiman Over Fabulous Ladies Agartha Takyiwaa’s Murder\" from Daily Guide Network (Ghana) via Gemini."
+  },
+  {
+    "id": "log-1793633738298-z9e1i",
+    "timestamp": "2026-11-02T15:35:38.298Z",
+    "level": "info",
+    "category": "quality",
+    "message": "Queued article \"Hangout GH Brief: FIFA To Build Two New Astro Turf Pitches At Ghanaman Soccer Centre\" for review (Score: 79%)."
+  },
+  {
+    "id": "log-1793633738296-bpowp",
+    "timestamp": "2026-11-02T15:35:38.296Z",
+    "level": "warn",
+    "category": "rewriting",
+    "message": "Gemini API fallback invoked: {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+  },
+  {
+    "id": "log-1793633735376-zdnif",
+    "timestamp": "2026-11-02T15:35:35.376Z",
+    "level": "info",
+    "category": "rewriting",
+    "message": "Rewriting story \"FIFA To Build Two New Astro Turf Pitches At Ghanaman Soccer Centre\" from Daily Guide Network (Ghana) via Gemini."
+  },
+  {
+    "id": "log-1793633735374-qvtxg",
+    "timestamp": "2026-11-02T15:35:35.374Z",
+    "level": "info",
+    "category": "discovery",
+    "message": "Fetched 13 raw stories from \"Daily Guide Network (Ghana)\"."
+  },
+  {
+    "id": "log-1793633735211-u3u61",
+    "timestamp": "2026-11-02T15:35:35.211Z",
+    "level": "info",
+    "category": "discovery",
+    "message": "Starting news discovery across 6 enabled sources."
+  },
+  {
+    "id": "log-1793633295968-vecco",
+    "timestamp": "2026-11-02T15:28:15.968Z",
+    "level": "info",
+    "category": "discovery",
+    "message": "Fetched 28 raw stories from \"GFA Official Press Dispatches\"."
+  },
+  {
+    "id": "log-1793633295598-u5791",
+    "timestamp": "2026-11-02T15:28:15.598Z",
+    "level": "warn",
+    "category": "discovery",
+    "message": "Error fetching feed Techpoint Africa: Status code 403"
+  },
+  {
+    "id": "log-1793633295543-3vpsq",
+    "timestamp": "2026-11-02T15:28:15.543Z",
+    "level": "info",
+    "category": "discovery",
+    "message": "Fetched 50 raw stories from \"MyJoyOnline Business\"."
+  },
+  {
+    "id": "log-1793633294452-5ozvh",
+    "timestamp": "2026-11-02T15:28:14.452Z",
+    "level": "info",
+    "category": "discovery",
+    "message": "Fetched 31 raw stories from \"BBC News Africa\"."
+  },
+  {
+    "id": "log-1793633294405-mizm7",
+    "timestamp": "2026-11-02T15:28:14.405Z",
+    "level": "warn",
+    "category": "discovery",
+    "message": "Error fetching feed GhanaWeb Entertainment: Feed not recognized as RSS 1 or 2."
+  },
+  {
+    "id": "log-1793633294323-qi48t",
+    "timestamp": "2026-11-02T15:28:14.323Z",
+    "level": "warn",
+    "category": "discovery",
+    "message": "Error fetching feed Citi Newsroom (Ghana): Invalid character in entity name\nLine: 5\nColumn: 269\nChar: &"
+  },
+  {
+    "id": "log-1793633292830-vci70",
+    "timestamp": "2026-11-02T15:28:12.830Z",
+    "level": "info",
+    "category": "discovery",
+    "message": "Starting news discovery across 6 enabled sources."
+  },
+  {
+    "id": "log-1793633292828-vfcfg",
+    "timestamp": "2026-11-02T15:28:12.828Z",
+    "level": "info",
+    "category": "discovery",
+    "message": "Manual news discovery trigger received from admin."
+  },
+  {
+    "id": "log-1793631800429-dbu7y",
+    "timestamp": "2026-11-02T15:03:20.429Z",
+    "level": "success",
+    "category": "publishing",
+    "message": "Manually approved and published: \"Hangout GH Brief: 2026-27 Premier League: TV schedule for Matchday 10 announced\" by Managing Editor."
+  },
+  {
+    "id": "log-1793631783007-kfemc",
+    "timestamp": "2026-11-02T15:03:03.007Z",
+    "level": "info",
+    "category": "quality",
+    "message": "Queued article \"Hangout GH Brief: 2026-27 Premier League: TV schedule for Matchday 10 announced\" for review (Score: 75%)."
+  },
+  {
+    "id": "log-1793631783006-bgcyb",
+    "timestamp": "2026-11-02T15:03:03.006Z",
+    "level": "warn",
+    "category": "rewriting",
+    "message": "Gemini API fallback invoked: {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+  },
+  {
+    "id": "log-1793631782246-s0asi",
+    "timestamp": "2026-11-02T15:03:02.246Z",
+    "level": "info",
+    "category": "rewriting",
+    "message": "Rewriting story \"2026-27 Premier League: TV schedule for Matchday 10 announced\" from GFA Official Press Dispatches via Gemini."
+  },
+  {
+    "id": "log-1793631782246-ss1f0",
+    "timestamp": "2026-11-02T15:03:02.246Z",
+    "level": "info",
+    "category": "quality",
+    "message": "Queued article \"Hangout GH Brief: Coach Salifu Fatawu excited with performance of U\" for review (Score: 75%)."
+  },
+  {
+    "id": "log-1793631782245-czpj1",
+    "timestamp": "2026-11-02T15:03:02.245Z",
+    "level": "warn",
+    "category": "rewriting",
+    "message": "Gemini API fallback invoked: {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+  },
+  {
+    "id": "log-1793631778566-7jemi",
+    "timestamp": "2026-11-02T15:02:58.566Z",
+    "level": "info",
+    "category": "rewriting",
+    "message": "Rewriting story \"Coach Salifu Fatawu excited with performance of U-15 Boys after 7th place finish in Azerbaijan\" from GFA Official Press Dispatches via Gemini."
+  },
+  {
+    "id": "log-1793631778566-od3wa",
+    "timestamp": "2026-11-02T15:02:58.566Z",
+    "level": "info",
+    "category": "quality",
+    "message": "Queued article \"Hangout GH Brief: Your prayers helped us - Coach Fatawu thanks Ghanaians after U\" for review (Score: 75%)."
+  },
+  {
+    "id": "log-1793631778565-z5b7s",
+    "timestamp": "2026-11-02T15:02:58.565Z",
+    "level": "warn",
+    "category": "rewriting",
+    "message": "Gemini API fallback invoked: {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+  },
+  {
+    "id": "log-1793631777135-sps5l",
+    "timestamp": "2026-11-02T15:02:57.135Z",
+    "level": "info",
+    "category": "rewriting",
+    "message": "Rewriting story \"Your prayers helped us - Coach Fatawu thanks Ghanaians after U-15 World Cup heroics\" from GFA Official Press Dispatches via Gemini."
+  },
+  {
+    "id": "log-1793631777135-vf1ni",
+    "timestamp": "2026-11-02T15:02:57.135Z",
+    "level": "info",
+    "category": "discovery",
+    "message": "Fetched 28 raw stories from \"GFA Official Press Dispatches\"."
+  },
+  {
+    "id": "log-1793631776763-x5efr",
+    "timestamp": "2026-11-02T15:02:56.763Z",
+    "level": "warn",
+    "category": "discovery",
+    "message": "Error fetching feed Techpoint Africa: Status code 403"
+  },
+  {
+    "id": "log-1793631776716-62sus",
+    "timestamp": "2026-11-02T15:02:56.716Z",
+    "level": "info",
+    "category": "quality",
+    "message": "Queued article \"Hangout GH Brief: Land ownership disputes hinder climate project financing – CBG Sustainable Financing head\" for review (Score: 72%)."
+  },
+  {
+    "id": "log-1793631776714-nfklh",
+    "timestamp": "2026-11-02T15:02:56.714Z",
+    "level": "warn",
+    "category": "rewriting",
+    "message": "Gemini API fallback invoked: {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+  },
+  {
+    "id": "log-1793631766340-5j81y",
+    "timestamp": "2026-11-02T15:02:46.340Z",
+    "level": "info",
+    "category": "rewriting",
+    "message": "Rewriting story \"Land ownership disputes hinder climate project financing – CBG Sustainable Financing head\" from MyJoyOnline Business via Gemini."
+  },
+  {
+    "id": "log-1793631766339-1l0fc",
+    "timestamp": "2026-11-02T15:02:46.339Z",
+    "level": "info",
+    "category": "quality",
+    "message": "Queued article \"Hangout GH Brief: KIC and Mastercard Foundation announce Winners of 2026 AgriTech Challenge Pro\" for review (Score: 79%)."
+  },
+  {
+    "id": "log-1793631766338-s2bxs",
+    "timestamp": "2026-11-02T15:02:46.338Z",
+    "level": "warn",
+    "category": "rewriting",
+    "message": "Gemini API fallback invoked: {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+  },
+  {
+    "id": "log-1793631765197-nu3ms",
+    "timestamp": "2026-11-02T15:02:45.197Z",
+    "level": "info",
+    "category": "rewriting",
+    "message": "Rewriting story \"KIC and Mastercard Foundation announce Winners of 2026 AgriTech Challenge Pro\" from MyJoyOnline Business via Gemini."
+  },
+  {
+    "id": "log-1793631765196-5bylh",
+    "timestamp": "2026-11-02T15:02:45.197Z",
+    "level": "info",
+    "category": "quality",
+    "message": "Queued article \"Hangout GH Brief: CIB, Ghana’s new Governing Council sworn into office by Education Minister\" for review (Score: 79%)."
+  },
+  {
+    "id": "log-1793631765194-26t58",
+    "timestamp": "2026-11-02T15:02:45.194Z",
+    "level": "warn",
+    "category": "rewriting",
+    "message": "Gemini API fallback invoked: {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+  },
+  {
+    "id": "log-1793631763507-6zfno",
+    "timestamp": "2026-11-02T15:02:43.507Z",
+    "level": "info",
+    "category": "rewriting",
+    "message": "Rewriting story \"CIB, Ghana’s new Governing Council sworn into office by Education Minister\" from MyJoyOnline Business via Gemini."
+  },
+  {
+    "id": "log-1793631763506-ykb2d",
+    "timestamp": "2026-11-02T15:02:43.506Z",
+    "level": "info",
+    "category": "discovery",
+    "message": "Fetched 50 raw stories from \"MyJoyOnline Business\"."
+  },
+  {
+    "id": "log-1793631762425-arpmm",
+    "timestamp": "2026-11-02T15:02:42.425Z",
+    "level": "error",
+    "category": "rewriting",
+    "message": "Failed to rewrite \"Suited and booted: How Joseph Kabila went from president to rebel leader \": Source material is too sparse to produce an authoritative, verified article."
+  },
+  {
+    "id": "log-1793631762424-3fvku",
+    "timestamp": "2026-11-02T15:02:42.424Z",
+    "level": "info",
+    "category": "rewriting",
+    "message": "Rewriting story \"Suited and booted: How Joseph Kabila went from president to rebel leader \" from BBC News Africa via Gemini."
+  },
+  {
+    "id": "log-1793631762424-t9jaa",
+    "timestamp": "2026-11-02T15:02:42.424Z",
+    "level": "error",
+    "category": "rewriting",
+    "message": "Failed to rewrite \"Uganda begins withdrawing troops from Somalia after 20 years\": Source material is too sparse to produce an authoritative, verified article."
+  },
+  {
+    "id": "log-1793631762423-auxou",
+    "timestamp": "2026-11-02T15:02:42.423Z",
+    "level": "info",
+    "category": "rewriting",
+    "message": "Rewriting story \"Uganda begins withdrawing troops from Somalia after 20 years\" from BBC News Africa via Gemini."
+  },
+  {
+    "id": "log-1793631762423-qlmhi",
+    "timestamp": "2026-11-02T15:02:42.423Z",
+    "level": "error",
+    "category": "rewriting",
+    "message": "Failed to rewrite \"Five arrested after South African farmer shot and tortured\": Source material is too sparse to produce an authoritative, verified article."
+  },
+  {
+    "id": "log-1793631762421-6iflr",
+    "timestamp": "2026-11-02T15:02:42.421Z",
+    "level": "info",
+    "category": "rewriting",
+    "message": "Rewriting story \"Five arrested after South African farmer shot and tortured\" from BBC News Africa via Gemini."
+  },
+  {
+    "id": "log-1793631762420-ces5r",
+    "timestamp": "2026-11-02T15:02:42.420Z",
+    "level": "info",
+    "category": "discovery",
+    "message": "Fetched 31 raw stories from \"BBC News Africa\"."
+  },
+  {
+    "id": "log-1793631762373-cemr2",
+    "timestamp": "2026-11-02T15:02:42.373Z",
+    "level": "warn",
+    "category": "discovery",
+    "message": "Error fetching feed GhanaWeb Entertainment: Feed not recognized as RSS 1 or 2."
+  },
+  {
+    "id": "log-1793631762216-g2tgy",
+    "timestamp": "2026-11-02T15:02:42.216Z",
+    "level": "warn",
+    "category": "discovery",
+    "message": "Error fetching feed Citi Newsroom (Ghana): Invalid character in entity name\nLine: 5\nColumn: 269\nChar: &"
+  },
+  {
+    "id": "log-1793631760769-7bep9",
+    "timestamp": "2026-11-02T15:02:40.769Z",
+    "level": "info",
+    "category": "discovery",
+    "message": "Starting news discovery across 6 enabled sources."
+  },
+  {
+    "id": "log-1793631760768-4qr3s",
+    "timestamp": "2026-11-02T15:02:40.768Z",
+    "level": "info",
+    "category": "discovery",
+    "message": "Manual news discovery trigger received from admin."
+  },
+  {
+    "id": "log-1",
+    "timestamp": "2026-11-02T15:02:40.768Z",
+    "level": "info",
+    "category": "system",
+    "message": "Hangout GH AI Newsroom Automation Daemon initialized successfully."
+  }
+]

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (function() {
+        if (typeof window !== 'undefined') {
+          var OriginalWebSocket = window.WebSocket;
+          if (OriginalWebSocket) {
+            window.WebSocket = function(url, protocols) {
+              var isViteHmr = false;
+              if (protocols === 'vite-hmr' || (Array.isArray(protocols) && protocols.indexOf('vite-hmr') !== -1)) {
+                isViteHmr = true;
+              }
+              if (typeof url === 'string' && (url.indexOf('token=') !== -1 || url.indexOf('vite') !== -1)) {
+                isViteHmr = true;
+              }
+
+              if (isViteHmr) {
+                var listeners = {};
+                var fakeWs = {
+                  readyState: 1, // WebSocket.OPEN
+                  CONNECTING: 0,
+                  OPEN: 1,
+                  CLOSING: 2,
+                  CLOSED: 3,
+                  url: url,
+                  protocol: 'vite-hmr',
+                  binaryType: 'blob',
+                  bufferedAmount: 0,
+                  extensions: '',
+                  onopen: null,
+                  onclose: null,
+                  onerror: null,
+                  onmessage: null,
+                  addEventListener: function(type, fn) {
+                    listeners[type] = listeners[type] || [];
+                    listeners[type].push(fn);
+                  },
+                  removeEventListener: function(type, fn) {
+                    if (!listeners[type]) return;
+                    listeners[type] = listeners[type].filter(function(cb) { return cb !== fn; });
+                  },
+                  dispatchEvent: function(event) {
+                    var cbs = listeners[event.type] || [];
+                    cbs.forEach(function(cb) { cb(event); });
+                    return true;
+                  },
+                  send: function() {},
+                  close: function() {
+                    fakeWs.readyState = 3;
+                  }
+                };
+                return fakeWs;
+              }
+
+              return protocols !== undefined ? new OriginalWebSocket(url, protocols) : new OriginalWebSocket(url);
+            };
+
+            window.WebSocket.prototype = OriginalWebSocket.prototype;
+            window.WebSocket.CONNECTING = OriginalWebSocket.CONNECTING;
+            window.WebSocket.OPEN = OriginalWebSocket.OPEN;
+            window.WebSocket.CLOSING = OriginalWebSocket.CLOSING;
+            window.WebSocket.CLOSED = OriginalWebSocket.CLOSED;
+          }
+
+          window.addEventListener('error', function(event) {
+            var text = [
+              event.message || '',
+              event.filename || '',
+              (event.error && event.error.stack) ? event.error.stack : ''
+            ].join(' ');
+            if (
+              text.indexOf('@vite/client') !== -1 ||
+              text.indexOf('createWebSocketModuleRunnerTransport') !== -1 ||
+              text.indexOf('WebSocket') !== -1 ||
+              text.indexOf('vite-hmr') !== -1
+            ) {
+              event.preventDefault();
+              event.stopImmediatePropagation();
+              return true;
+            }
+          }, true);
+
+          window.addEventListener('unhandledrejection', function(event) {
+            var reasonStr = '';
+            try {
+              reasonStr = String(event.reason && (event.reason.stack || event.reason.message || event.reason));
+            } catch(e) {}
+            if (
+              reasonStr.indexOf('@vite/client') !== -1 ||
+              reasonStr.indexOf('createWebSocketModuleRunnerTransport') !== -1 ||
+              reasonStr.indexOf('WebSocket') !== -1 ||
+              reasonStr.indexOf('vite-hmr') !== -1
+            ) {
+              event.preventDefault();
+              event.stopImmediatePropagation();
+              return true;
+            }
+          }, true);
+        }
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hangout GH — Africa's Stories. Your World.</title>
+    <meta name="description" content="Next-generation multimedia publishing platform and WordPress ecosystem for Ghana, Africa, and the global diaspora." />
+    <meta property="og:title" content="Hangout GH — Africa's Stories. Your World." />
+    <meta property="og:description" content="Next-generation multimedia publishing platform and WordPress ecosystem for Ghana, Africa, and the global diaspora." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/hangout-gh-logo.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "jtype-necklace",
+    "slug": "necklace",
+    "name": "Necklace",
+    "active": true,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z"
+  },
+  {
+    "id": "jtype-bracelet",
+    "slug": "bracelet",
+    "name": "Bracelet",
+    "active": true,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z"
+  },
+  {
+    "id": "jtype-earrings",
+    "slug": "earrings",
+    "name": "Earrings",
+    "active": true,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z"
+  },
+  {
+    "id": "jtype-ring",
+    "slug": "ring",
+    "name": "Ring",
+    "active": true,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z"
+  },
+  {
+    "id": "jtype-anklet",
+    "slug": "anklet",
+    "name": "Anklet",
+    "active": true,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z"
+  },
+  {
+    "id": "jtype-set",
+    "slug": "set",
+    "name": "Suite / Set",
+    "active": true,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z"
+  },
+  {
+    "id": "jtype-pendant",
+    "slug": "pendant",
+    "name": "Pendant",
+    "active": true,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z"
+  },
+  {
+    "id": "jtype-cufflinks",
+    "slug": "cufflinks",
+    "name": "Cufflinks",
+    "active": true,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z"
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "automationEnabled": true,
+  "emergencyPaused": false,
+  "publishingMode": "manual_approval",
+  "dailyPublishingLimit": 5,
+  "publishedTodayCount": 3,
+  "lastPublishedAt": "2026-11-15T21:12:49.735Z",
+  "minPublishIntervalMinutes": 30,
+  "publishingTimeWindow": {
+    "enabled": true,
+    "startHour": 6,
+    "endHour": 23,
+    "timezone": "GMT"
+  },
+  "checkIntervalMinutes": 20,
+  "qualityThreshold": 75,
+  "categoryLimits": {
+    "ghana-entertainment": 2,
+    "african-entertainment": 2,
+    "celebrity-news": 2,
+    "music": 2,
+    "sports": 2,
+    "lifestyle": 2,
+    "technology": 2,
+    "business": 2,
+    "international": 2,
+    "tourism-travel": 2,
+    "ghana-news": 2
+  },
+  "categoryStyles": {
+    "ghana-entertainment": {
+      "tone": "Lively, culturally grounded, energetic yet verified Ghanaian entertainment reporting",
+      "styleGuide": "Focus on artistic excellence, cultural resonance, industry movements, and accurate reporting without sensationalist slander.",
+      "targetAudience": "Ghanaian youth, diaspora entertainment enthusiasts, and African culture lovers",
+      "lengthPreference": "standard"
+    },
+    "african-entertainment": {
+      "tone": "Pan-African storytelling with continental reach and cultural depth",
+      "styleGuide": "Connect trends across Nollywood, South African cinema, Francophone arts, and global African festivals.",
+      "targetAudience": "Pan-African readers, global diaspora, culture scholars",
+      "lengthPreference": "standard"
+    },
+    "celebrity-news": {
+      "tone": "Fact-based, respectful, sophisticated celebrity and personality journalism",
+      "styleGuide": "Strictly avoid unverified rumors. Highlight artistic milestones, verified public statements, and humanitarian endeavors.",
+      "targetAudience": "General public seeking authentic, dignifying coverage of African public figures",
+      "lengthPreference": "short"
+    },
+    "music": {
+      "tone": "Informative music industry analysis, release reviews, chart intelligence, and sound architecture",
+      "styleGuide": "Cover production quality, Afrobeats/Highlife/Amapiano/Drill lineage, streaming milestones, and tour coverage.",
+      "targetAudience": "Music creators, streaming listeners, concertgoers, A&R executives",
+      "lengthPreference": "standard"
+    },
+    "sports": {
+      "tone": "Sharp, tactical, accurate sports journalism with Ghanaian and African pride",
+      "styleGuide": "Analyze match tactics, transfer dynamics, youth development, Black Stars performances, and Ghanaian athletes abroad.",
+      "targetAudience": "Sports fans, coaches, players, sports betting analysts",
+      "lengthPreference": "standard"
+    },
+    "lifestyle": {
+      "tone": "Magazine-grade narrative journalism exploring wellness, gastronomy, and modern African living",
+      "styleGuide": "Rich, vivid descriptions of culinary traditions, wellness practices, architectural spaces, and African design aesthetics.",
+      "targetAudience": "Contemporary urbanites, wellness seekers, culinary enthusiasts",
+      "lengthPreference": "standard"
+    },
+    "technology": {
+      "tone": "Authoritative, forward-looking tech reporting spotlighting African innovation and digital infrastructure",
+      "styleGuide": "Explain technical concepts clearly, analyze startup capital efficiency, telecom connectivity, and artificial intelligence.",
+      "targetAudience": "Tech founders, software engineers, venture capitalists, policy makers",
+      "lengthPreference": "in-depth"
+    },
+    "business": {
+      "tone": "Sophisticated macroeconomic and market reporting grounded in West African financial realities",
+      "styleGuide": "Cover Bank of Ghana fiscal updates, AfCFTA trade progress, Cedi stability, sovereign debt, cocoa/gold commodities, and fintech.",
+      "targetAudience": "Investors, business executives, entrepreneurs, economic researchers",
+      "lengthPreference": "in-depth"
+    },
+    "international": {
+      "tone": "Objective, analytical international journalism connecting global geopolitics to African interests",
+      "styleGuide": "Analyze UN resolutions, bilateral trade deals, climate summits, and global security through an African strategic lens.",
+      "targetAudience": "Diplomats, academics, international affairs readers",
+      "lengthPreference": "standard"
+    },
+    "tourism-travel": {
+      "tone": "Evocative, inspiring travel journalism celebrating Ghanaian and African destinations",
+      "styleGuide": "Provide practical travel insights, historical context (castles, shrines, national parks), eco-tourism, and hospitality reviews.",
+      "targetAudience": "Tourists, returnees, heritage seekers, adventure travelers",
+      "lengthPreference": "standard"
+    },
+    "ghana-news": {
+      "tone": "Authoritative national civic journalism with balance, fairness, and verified facts",
+      "styleGuide": "Cover Parliament, governance, judicial developments, healthcare, education, and regional development across all 16 regions.",
+      "targetAudience": "Ghanaian citizens, policymakers, diaspora tracking national affairs",
+      "lengthPreference": "standard"
+    }
+  },
+  "autoSocialPosting": true,
+  "socialSharingConfig": {
+    "webhookUrl": "",
+    "telegramBotToken": "",
+    "telegramChatId": "",
+    "autoShareOnPublish": true
+  },
+  "googleSearchConsole": {
+    "verificationToken": "gsc-hangout-gh-verified-2026",
+    "autoPingEnabled": true,
+    "lastPingAt": "2026-11-15T21:12:49.949Z",
+    "lastPingStatus": "HTTP 404"
+  },
+  "monthlyBudgetLimitUsd": 15,
+  "currentSpendUsd": 0.18165
+}

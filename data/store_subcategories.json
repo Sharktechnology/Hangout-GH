@@ -1,0 +1,57 @@
+[
+  {
+    "id": "sub-african-heritage",
+    "slug": "african-heritage",
+    "name": "African Heritage Collection",
+    "tagline": "Centuries of Krobo Glassmaking & Ashanti Lost-Wax Metallurgy",
+    "description": "Authentic Ghanaian beadwork, recycled kiln glass from Krobo Odumase, and hand-cast Ashanti brass pendants celebrating indigenous ancestral symbolism.",
+    "coverImage": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1200&q=80",
+    "active": true,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z"
+  },
+  {
+    "id": "sub-fashion-jewelry",
+    "slug": "fashion-jewelry",
+    "name": "Fashion Jewelry",
+    "tagline": "Modern Ghanaian Statement Accents for Everyday Radiance",
+    "description": "Chic layered necklaces, sculptural hammered cuffs, geometric drop earrings, signet rings, and delicate anklets curated for contemporary cosmopolitan living.",
+    "coverImage": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1200&q=80",
+    "active": true,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z"
+  },
+  {
+    "id": "sub-premium-jewelry",
+    "slug": "premium-jewelry",
+    "name": "Premium Jewelry",
+    "tagline": "Verified Precious Metals & Certified Assay Authenticity",
+    "description": "Solid 925 sterling silver and 18K gold vermeil (2.5 microns) heirloom masterworks. Officially hallmarked and verified for metallurgical purity.",
+    "coverImage": "https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=1200&q=80",
+    "active": true,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z"
+  },
+  {
+    "id": "sub-personalized-jewelry",
+    "slug": "personalized-jewelry",
+    "name": "Personalized Jewelry",
+    "tagline": "Bespoke Nameplates & Custom Hand-Engraved Talismans",
+    "description": "Hand-chiseled Akan day-name necklaces, custom birth-talisman cuffs, and personalized Adinkra pendants made-to-order by Ghanaian master engravers.",
+    "coverImage": "https://images.unsplash.com/photo-1600003014755-ba31aa59c4b6?auto=format&fit=crop&w=1200&q=80",
+    "active": true,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z"
+  },
+  {
+    "id": "sub-jewelry-gifts",
+    "slug": "jewelry-gifts",
+    "name": "Jewelry Gifts",
+    "tagline": "Treasured Keepsakes for Weddings, Anniversaries & Milestones",
+    "description": "Curated gift boxes, traditional Ghanaian royal bridal suites, anniversary celebration duets, and numbered keepsake packaging with personalized calligraphy.",
+    "coverImage": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=1200&q=80",
+    "active": true,
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z"
+  }
+]

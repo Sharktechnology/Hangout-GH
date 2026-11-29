@@ -1,0 +1,9 @@
+{
+  "totalRequests": 54,
+  "totalPromptTokens": 87800,
+  "totalCompletionTokens": 33700,
+  "estimatedCostUsd": 0.18165,
+  "todayRequests": 17,
+  "todaySpendUsd": 0.02562,
+  "lastResetDate": "2026-11-02"
+}
